@@ -1,0 +1,14 @@
+{
+    "validUser": {
+        "username": "tomsmith",
+        "password": "SuperSecretPassword!"
+    },
+    "invalidUser": {
+        "username": "tomsmith",
+        "password": "asalaja"
+    },
+    "nonexistUser": {
+        "username": "bongbong",
+        "password": "SuperSecretPassword!"
+    }
+}
