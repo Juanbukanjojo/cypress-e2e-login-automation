@@ -1,21 +1,48 @@
-# Cypress E2E Automation Testing
+# Cypress E2E Automation – Login Flow
 
-This repository contains end-to-end (E2E) automation tests using **Cypress**.
+This repository contains an End-to-End (E2E) automation testing project built using **Cypress**.  
+The main purpose of this project is to demonstrate QA automation best practices for **portfolio purposes**.
+
+---
 
 ## 📌 Project Overview
-This project is designed to test critical user flows such as:
-- Login functionality
-- Authentication validation
-- Positive and negative test scenarios
 
-The goal of this project is to ensure application stability and reduce regression risk.
+- **Testing Type:** End-to-End (E2E)
+- **Framework:** Cypress
+- **Target Application:** https://the-internet.herokuapp.com/login
+- **Feature Covered:** User Login
 
-## 🛠 Tech Stack
-- Cypress
-- JavaScript
-- Node.js
+The test is designed using a **single `it` flow** to optimize execution speed by avoiding unnecessary browser reloads between tests.
 
-## 📂 Project Structure
+---
+
+## 🧪 Test Scenario Covered
+
+The login flow covers the following scenarios in sequence:
+
+### 1️⃣ Visual Validation
+- Login form visibility
+- Username input field
+- Password input field
+- Login button
+
+### 2️⃣ Negative Test Cases
+- Login with empty username and password
+- Login with empty username
+- Login with empty password
+- Login with invalid username
+- Login with invalid password
+
+### 3️⃣ Happy Path
+- Login with valid credentials
+- Successful redirection to secure page
+- Success message validation
+
+---
+
+## ⚙️ Project Structure
+
+```text
 cypress/
 ├── e2e/
 │   └── Auth/
@@ -27,45 +54,30 @@ cypress/
 │   └── e2e.js
 cypress.config.js
 package.json
-README.md
 
-## 🚀 How to Run the Test
 
-### 1️⃣ Install dependencies
-```bash
+## How to run the project
+
+1️⃣ Install Dependencies
 npm install
 
+2️⃣ Open Cypress Test Runner
 npx cypress open
 
-🧪 Test Scenarios Covered
+## Testing Approach:
+- Single 'it' block for faster execution
+- Logical test flow: visual → negative → happy path
+- Reusable custom command for login
+- Clear logging using 'cy.log()' for readability
 
-Valid login (happy path)
+This approach is suitable for smoke and functional E2E testing, especially when execution speed is prioritized.
 
-Invalid username
+## 👤 Author
 
-Invalid password
+**Dwiputra Juan Ambadatu**
+Intern QA Engineer | Manual & Automation Testing
+Tech Stack: Cypress, JavaScript, Git, GitHub
 
-UI validation
+📎 Notes
 
-📈 Test Strategy
-
-Smoke testing for critical flows
-
-Regression testing for core functionalities
-
-Reusable commands to improve maintainability
-
-⚠️ Notes
-
-node_modules is excluded using .gitignore
-
-Make sure Node.js is installed before running the project
-
-## 🎯 Purpose
-This project is part of my QA Automation learning journey and demonstrates:
-- E2E automation testing best practices
-- Cypress test structuring
-- Efficient test execution strategy
-
-👤 Author
-Dwiputra Juan Ambadatu
+This project is created as part of a QA Automation learning journey and portfolio showcase.
